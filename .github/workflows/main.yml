@@ -2,7 +2,7 @@ name: Pluto TV Data Updater
 
 on:
   schedule:
-    - cron: '0 */5 * * *'
+    - cron: '0 */4 * * *'
   push:
     branches: [ "main" ]
   pull_request:
