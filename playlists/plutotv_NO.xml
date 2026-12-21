@@ -2410,7 +2410,7 @@
     <programme channel="660bfca524e1d000085b6007-NO" start="20261221193600 +0000" stop="20261221211000 +0000">
         <title>FIFA Beach Soccer</title>
         <desc>Fotballunderholdning for fans! Se dokumentarer, originalserier og utvalgte direktesendte kamper samt historiske øyeblikk fra FIFA World Cup:tm:, FIFA Club World Cup:tm:, FIFA Women's World Cup:tm: og mer.</desc>
-        <icon src="https://images.pluto.tv/series/680a7cc200cabfe6fe0e8581/tile_1797873598481.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/680a7cc200cabfe6fe0e8581/tile_1797884308648.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="660bfca524e1d000085b6007-NO" start="20261221211000 +0000" stop="20261221223400 +0000">
         <title>Beach Soccer</title>
@@ -2420,7 +2420,7 @@
     <programme channel="660bfca524e1d000085b6007-NO" start="20261221223400 +0000" stop="20261222000800 +0000">
         <title>FIFA Beach Soccer</title>
         <desc>Fotballunderholdning for fans! Se dokumentarer, originalserier og utvalgte direktesendte kamper samt historiske øyeblikk fra FIFA World Cup:tm:, FIFA Club World Cup:tm:, FIFA Women's World Cup:tm: og mer.</desc>
-        <icon src="https://images.pluto.tv/series/680a7cc200cabfe6fe0e8581/tile_1797873598481.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/680a7cc200cabfe6fe0e8581/tile_1797884308648.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="660bff5724e1d000085b7c07-NO" start="20261221184900 +0000" stop="20261221191600 +0000">
         <title>South Park: Kjærlighet, ikke Warcraft</title>
@@ -10558,7 +10558,7 @@ sport, trening, underholdning og dokumentar. Bli med for ukentlige direktesendin
     <programme channel="660bfca524e1d000085b6007-NO" start="20261221223400 +0000" stop="20261222000800 +0000">
         <title>FIFA Beach Soccer</title>
         <desc>Fotballunderholdning for fans! Se dokumentarer, originalserier og utvalgte direktesendte kamper samt historiske øyeblikk fra FIFA World Cup:tm:, FIFA Club World Cup:tm:, FIFA Women's World Cup:tm: og mer.</desc>
-        <icon src="https://images.pluto.tv/series/680a7cc200cabfe6fe0e8581/tile_1797873598481.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/680a7cc200cabfe6fe0e8581/tile_1797884308648.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="660bfca524e1d000085b6007-NO" start="20261222000800 +0000" stop="20261222014300 +0000">
         <title>1991 FIFA Women's World Cup</title>
@@ -11035,6 +11035,11 @@ sport, trening, underholdning og dokumentar. Bli med for ukentlige direktesendin
         <icon src="https://images.pluto.tv/series/69712b01b06fa36c2ba2d0f9/tile_1785525467448.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="68ac55fe3efb41cd979a6877-NO" start="20261222032000 +0000" stop="20261222060000 +0000">
+        <title>Snooker 900</title>
+        <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
+        <icon src="https://images.pluto.tv/series/68e4c9a0d70c07ace88ec7ea/tile_1786097755913.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68ac55fe3efb41cd979a6877-NO" start="20261222060000 +0000" stop="20261222113000 +0000">
         <title>Snooker 900</title>
         <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
         <icon src="https://images.pluto.tv/series/68e4c9a0d70c07ace88ec7ea/tile_1786097755913.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
@@ -19112,6 +19117,11 @@ sport, trening, underholdning og dokumentar. Bli med for ukentlige direktesendin
         <title>Snooker 900</title>
         <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
         <icon src="https://images.pluto.tv/series/68e4c9a0d70c07ace88ec7ea/tile_1786097755913.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68ac55fe3efb41cd979a6877-NO" start="20261222113000 +0000" stop="20261222150000 +0000">
+        <title>Snooker 900</title>
+        <desc>Snooker 900 er den nye hurtige og spennende versjonen av spillet! Kom og se ukentlige konkurranser, arkiv spill, studio segmenter og mye mer.</desc>
+        <icon src="https://images.pluto.tv/series/69712b01b06fa36c2ba2d0f9/tile_1785525467448.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="68f0f602a362b63a8df4efb4-NO" start="20261222021400 +0000" stop="20261222030533 +0000">
         <title>Medium</title>

@@ -10419,7 +10419,7 @@
     <programme channel="660c29b5aec9680008f5b4a4-CA" start="20261221193600 +0000" stop="20261221211000 +0000">
         <title>FIFA Beach Soccer</title>
         <desc>Football entertainment for fans! Watch documentaries, original series and select live matches as well as historic moments from the FIFA World Cup™️,  FIFA Club World Cup™️, FIFA Women's World Cup™️ and more.</desc>
-        <icon src="https://images.pluto.tv/series/680a7cc400cabfe6fe0e8a3d/tile_1797873585018.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/680a7cc400cabfe6fe0e8a3d/tile_1797884289774.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="660c29b5aec9680008f5b4a4-CA" start="20261221211000 +0000" stop="20261221223400 +0000">
         <title>Beach Soccer</title>
@@ -10429,7 +10429,7 @@
     <programme channel="660c29b5aec9680008f5b4a4-CA" start="20261221223400 +0000" stop="20261222000800 +0000">
         <title>FIFA Beach Soccer</title>
         <desc>Football entertainment for fans! Watch documentaries, original series and select live matches as well as historic moments from the FIFA World Cup™️,  FIFA Club World Cup™️, FIFA Women's World Cup™️ and more.</desc>
-        <icon src="https://images.pluto.tv/series/680a7cc400cabfe6fe0e8a3d/tile_1797873585018.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/680a7cc400cabfe6fe0e8a3d/tile_1797884289774.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="66fd394e9269330008413302-CA" start="20261221181500 +0000" stop="20261221203000 +0000">
         <title>2026 WBSC Women's Softball World Cup</title>
@@ -19186,6 +19186,11 @@
         <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
         <icon src="https://images.pluto.tv/series/68e4c9a0d70c07ace88ec726/tile_1786097144178.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="639b4f75d3d35c0007d37b30-CA" start="20261222060000 +0000" stop="20261222113000 +0000">
+        <title>Snooker 900</title>
+        <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
+        <icon src="https://images.pluto.tv/series/68e4c9a0d70c07ace88ec726/tile_1786097144178.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="64240d3d466225000827412b-CA" start="20261221214900 +0000" stop="20261222000500 +0000">
         <title>Paul McCartney - The Space Within US</title>
         <desc>Paul McCartney presents this special performance of the US Tour, made in the United States, 11 weeks and 34 shows, playing great compositions of his solo career along with some Wings and Beatles songs.</desc>
@@ -19444,7 +19449,7 @@
     <programme channel="660c29b5aec9680008f5b4a4-CA" start="20261221223400 +0000" stop="20261222000800 +0000">
         <title>FIFA Beach Soccer</title>
         <desc>Football entertainment for fans! Watch documentaries, original series and select live matches as well as historic moments from the FIFA World Cup™️,  FIFA Club World Cup™️, FIFA Women's World Cup™️ and more.</desc>
-        <icon src="https://images.pluto.tv/series/680a7cc400cabfe6fe0e8a3d/tile_1797873585018.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/680a7cc400cabfe6fe0e8a3d/tile_1797884289774.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="660c29b5aec9680008f5b4a4-CA" start="20261222000800 +0000" stop="20261222014300 +0000">
         <title>1991 FIFA Women's World Cup</title>
@@ -28276,6 +28281,11 @@
         <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
         <icon src="https://images.pluto.tv/series/68e4c9a0d70c07ace88ec726/tile_1786097144178.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="639b4f75d3d35c0007d37b30-CA" start="20261222113000 +0000" stop="20261222150000 +0000">
+        <title>Snooker 900</title>
+        <desc>Live Snooker 900, the new fast and exciting version of the game featuring many of the game’s legendary players in weekly competitions.</desc>
+        <icon src="https://images.pluto.tv/series/69712b00b06fa36c2ba2cef6/tile_1785524795684.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="64240d3d466225000827412b-CA" start="20261222012100 +0000" stop="20261222035800 +0000">
         <title>The Who: Live At The Isle Of Wight Festival 2004</title>
         <desc>In 2004 The Who returned to the Isle Of Wight Festival for the first time since their legendary performance in 1970; the group's UK concerts in 2004 were the first in their home country since the death of founder member John Entwistle.</desc>
@@ -28950,6 +28960,11 @@
         <title>Miller's Girl</title>
         <desc>A creative writing assignment yields complex results between a teacher and his talented student.</desc>
         <icon src="https://images.pluto.tv/series/6b073f07c8230a91ec095e02/tile_1795637091365.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="64a3d96f060e830008af6745-CA" start="20261222113100 +0000" stop="20261222132500 +0000">
+        <title>Mama</title>
+        <desc>As a woman (Jessica Chastain) tries to reintroduce her lover's (Nikolaj Coster-Waldau) traumatized nieces to a normal life, disturbing questions and occurrences suggest that a supernatural presence has followed the girls to her home.</desc>
+        <icon src="https://images.pluto.tv/series/68f6acc9c59f905cb0c84eb8/tile_1760996643364.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="66fabb00d8eb45000862415c-CA" start="20261222064441 +0000" stop="20261222071441 +0000">
         <title>The Great Christmas Light Fight</title>
@@ -34924,7 +34939,7 @@
     <programme channel="681b196b896dcc617f8558fe-CA" start="20261222104100 +0000" stop="20261222113700 +0000">
         <title>America's Port</title>
         <desc>Rubino has a close call with a fishing vessel; a hybrid ship plugs into shore-side power and produces no air pollution; a mammal rescue center and the Coast Guard rehabilitate sea lions.</desc>
-        <icon src="https://images.pluto.tv/series/68b1de7f2eb4d0c1a4fe61d5/tile_1797873881090.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/channels/681b196b896dcc617f8558fe/thumbnail_1756288019089.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="68679fc6bb46d0bdd38ac9a4-CA" start="20261222065100 +0000" stop="20261222074100 +0000">
         <title>America's Next Top Model</title>
@@ -44109,7 +44124,7 @@
     <programme channel="681b196b896dcc617f8558fe-CA" start="20261222104100 +0000" stop="20261222113700 +0000">
         <title>America's Port</title>
         <desc>Rubino has a close call with a fishing vessel; a hybrid ship plugs into shore-side power and produces no air pollution; a mammal rescue center and the Coast Guard rehabilitate sea lions.</desc>
-        <icon src="https://images.pluto.tv/series/68b1de7f2eb4d0c1a4fe61d5/tile_1797873881090.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/channels/681b196b896dcc617f8558fe/thumbnail_1756288019089.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="681b196b896dcc617f8558fe-CA" start="20261222113700 +0000" stop="20261222123200 +0000">
         <title>Pitchmen</title>
@@ -47485,6 +47500,11 @@
         <title>The Grudge 2</title>
         <desc>A young woman (Amber Tamblyn) encounters a terrible curse while searching for her missing sister (Sarah Michelle Gellar) in Tokyo.</desc>
         <icon src="https://images.pluto.tv/series/68f6accac59f905cb0c85215/tile_1760996594271.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="64a3d96f060e830008af6745-CA" start="20261222190200 +0000" stop="20261222204500 +0000">
+        <title>Pulse</title>
+        <desc>Some friends think a new Website is just a hoax with a clever marketing campaign until everyone who logs on dies.</desc>
+        <icon src="https://images.pluto.tv/series/65d8ba8b9255690013c7dca2/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="66fabb00d8eb45000862415c-CA" start="20261222144441 +0000" stop="20261222151441 +0000">
         <title>The Great Christmas Light Fight</title>

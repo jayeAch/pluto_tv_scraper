@@ -7420,7 +7420,7 @@ the sun's glare often only visible at sunrise or sunset.</desc>
     <programme channel="65031534d545e9000881ed10-GB" start="20261222020000 +0000" stop="20261222032000 +0000">
         <title>Heads We Go</title>
         <desc>A beautiful model spends all her money in order to follow a young man who has intrigued her, to Deauville.</desc>
-        <icon src="https://images.pluto.tv/channels/65031534d545e9000881ed10/thumbnail.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/6a997ddc4996e40ab2434718/tile_1797883927131.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="65a7ab137bdc8d0008487dfb-GB" start="20261221225351 +0000" stop="20261222004358 +0000">
         <title>The Centerfold Girls</title>
@@ -11013,6 +11013,11 @@ planet’s surface and their explosive force has crafted both mountains and crat
         <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
         <icon src="https://images.pluto.tv/series/68e4c9a0d70c07ace88ec757/tile_1787298641710.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="655b7cbb2c46f300086f0afa-GB" start="20261222060000 +0000" stop="20261222113000 +0000">
+        <title>Snooker 900</title>
+        <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
+        <icon src="https://images.pluto.tv/series/68e4c9a0d70c07ace88ec757/tile_1787298641710.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="65b14aae0cb1a100087a216e-GB" start="20261221224100 +0000" stop="20261221234700 +0000">
         <title>Boxing</title>
         <desc>Troy Williamson v Callum Simpson II.</desc>
@@ -13023,6 +13028,11 @@ planet’s surface and their explosive force has crafted both mountains and crat
         <desc>Talented attorney Yasmine Winter freezes in court, and her mistake allows a murderer go free. Her boss orders her to take a sabbatical but secretly, Yasmine plans to use the time away to rebuild the case she just lost.</desc>
         <icon src="https://images.pluto.tv/series/66bb08a861ac5000142e32fc/tile_1787676842856.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="5dbfedccc563080009b60f4a-GB" start="20261222070303 +0000" stop="20261222085339 +0000">
+        <title>The Night Of The Hunter</title>
+        <desc>Robert Mitchum stars in an unforgettable role as a psychopathic preacher in relentless pursuit of two children who have their dead father's stolen fortune hidden in a doll.  Shelley Winters co-stars.</desc>
+        <icon src="https://images.pluto.tv/series/6a340c33f667431af67b412d/tile_1781795892304.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="5dc02a44a9518600094273ac-GB" start="20261222023858 +0000" stop="20261222043258 +0000">
         <title>Space Truckers</title>
         <desc>A space trucker and his cute fiancee are on their way from a space station to Earth with an unknown cargo. When space pirates hijack them, 5000 disintegrator robots are found in the cargo.</desc>
@@ -13291,7 +13301,7 @@ planet’s surface and their explosive force has crafted both mountains and crat
     <programme channel="65031534d545e9000881ed10-GB" start="20261222020000 +0000" stop="20261222032000 +0000">
         <title>Heads We Go</title>
         <desc>A beautiful model spends all her money in order to follow a young man who has intrigued her, to Deauville.</desc>
-        <icon src="https://images.pluto.tv/channels/65031534d545e9000881ed10/thumbnail.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/6a997ddc4996e40ab2434718/tile_1797883927131.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="65031534d545e9000881ed10-GB" start="20261222032000 +0000" stop="20261222050300 +0000">
         <title>Lucky Jim</title>
@@ -13302,6 +13312,11 @@ planet’s surface and their explosive force has crafted both mountains and crat
         <title>Oliver Twist</title>
         <desc>David Lean's version of the Dickens classic about a 19th-century London waif and his adventures with young pickpockets.</desc>
         <icon src="https://images.pluto.tv/series/6b16bcdd5c442a5ee06a2d5f/tile_1796652342131.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="65031534d545e9000881ed10-GB" start="20261222071300 +0000" stop="20261222084300 +0000">
+        <title>The Pot Carriers</title>
+        <desc>In a moment of jealousy, James finds himself on the wrong side of the law for the first time in his life.</desc>
+        <icon src="https://images.pluto.tv/series/6a4b8b016fa7bb8b79b4d05a/tile_1783335682046.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="65a7ab137bdc8d0008487dfb-GB" start="20261222023526 +0000" stop="20261222041206 +0000">
         <title>Lady Libertine</title>
@@ -16965,6 +16980,11 @@ reach, and turning time consuming journeys into convenient commutes, but when th
         <title>Snooker 900</title>
         <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
         <icon src="https://images.pluto.tv/series/68e4c9a0d70c07ace88ec757/tile_1787298641710.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="655b7cbb2c46f300086f0afa-GB" start="20261222113000 +0000" stop="20261222150000 +0000">
+        <title>Snooker 900</title>
+        <desc>Live Snooker 900, the new fast and exciting version of the game featuring many of the game’s legendary players in weekly competitions.</desc>
+        <icon src="https://images.pluto.tv/series/69712b00b06fa36c2ba2cf5d/tile_1787298598778.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="65b14aae0cb1a100087a216e-GB" start="20261222025200 +0000" stop="20261222032500 +0000">
         <title>Boxing</title>
@@ -31511,6 +31531,11 @@ more than he bargained for.</desc>
         <desc>As a means of finding the legendary book known as the Key of Solomon, Flynn pairs with a brainy archaeologist to first acquire the map legend. Unfortunately, they must elude the sinister General Samir and the ulterior plans of Flynn's uncle.</desc>
         <icon src="https://images.pluto.tv/series/5d93d9087afd469ee4ddfe98/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="5dbfeb961b411c00090b52b3-GB" start="20261222190715 +0000" stop="20261222210107 +0000">
+        <title>Double Dragon</title>
+        <desc>Evil meets its match in this daring martial arts adventure about two teen brothers out to stop an obsessed tycoon from finding both halves of a mystical talisman.</desc>
+        <icon src="https://images.pluto.tv/series/677cf1483eea500013f7b341/tile_1766511724360.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="5dbfedccc563080009b60f4a-GB" start="20261222140721 +0000" stop="20261222154921 +0000">
         <title>A Sister’s Obsession</title>
         <desc>Kendra’s life couldn’t be more perfect – she has a loving husband, supportive best friend, and a blossoming career… and she was just awarded the title of "Educator of the Year."</desc>
@@ -31540,6 +31565,11 @@ more than he bargained for.</desc>
         <title>The Shape of Things to Come</title>
         <desc>Sometime in the future, man has set up colonies on the Moon, when Earth becomes uninhabitable. A madman decides to destroy the Moon colonies with his robots and automated ships, and only three people and their robot can stop him.</desc>
         <icon src="https://images.pluto.tv/series/64e3495fa5aa6e0013e8c909/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="5dc02a44a9518600094273ac-GB" start="20261222190406 +0000" stop="20261222205606 +0000">
+        <title>The Philadelphia Experiment EU</title>
+        <desc>In this classic sci-fi thriller, a US Navy destroyer escort participates in an "invisibility" experiment that inadvertently sends two sailors 40 years into the future.</desc>
+        <icon src="https://images.pluto.tv/series/5d990a027029e88fb4fe9970/tile_1787140802205.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="5dc3fc6b9133f500099c7d98-GB" start="20261222143946 +0000" stop="20261222163632 +0000">
         <title>Ghosthunters On Icy Trails</title>
@@ -31726,6 +31756,11 @@ more than he bargained for.</desc>
         <desc>A dramatization of the disaster in April 2010, when the offshore drilling rig called the Deepwater Horizon exploded, resulting in the worst oil spill in American history.</desc>
         <icon src="https://images.pluto.tv/series/6679fa95fe060c0013f14e42/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="6401d85a49839300087b116c-GB" start="20261222192400 +0000" stop="20261222215200 +0000">
+        <title>Patriots Day</title>
+        <desc>In the aftermath of the Boston Marathon bombings, police Sgt. Tommy Saunders, FBI Special Agent Richard DesLauriers and Commissioner Ed Davis join survivors, first responders and other investigators in a race against time to find the suspects.</desc>
+        <icon src="https://images.pluto.tv/series/668ed350dc6f2f0013bd0f48/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="64edf6eaa7ec0d000812f58c-GB" start="20261222144449 +0000" stop="20261222151449 +0000">
         <title>South Park starts at 9pm</title>
         <desc>CHANNEL STARTS AT 9PM Follow everyone's favorite troublemakers—Stan, Kyle, Cartman, and Kenny--from the very beginning of their unforgettable adventures.</desc>
@@ -31799,7 +31834,7 @@ more than he bargained for.</desc>
     <programme channel="65031534d545e9000881ed10-GB" start="20261222154800 +0000" stop="20261222171600 +0000">
         <title>Looking On the Bright Side</title>
         <desc>Gracie and Laurie are an item, both onstage and off; he writes the songs, and she sings them. Then Laurie has a taste of fame when he gets his first song published and spurns Gracie in pursuit of a glamorous actress.</desc>
-        <icon src="https://images.pluto.tv/channels/65031534d545e9000881ed10/thumbnail.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/66aa675a9322c00013096c44/tile_1797883924137.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="65031534d545e9000881ed10-GB" start="20261222171600 +0000" stop="20261222185100 +0000">
         <title>Jumping for Joy</title>

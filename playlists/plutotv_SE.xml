@@ -3695,7 +3695,7 @@ Helt klart en vildsvinsjakt som bjuder på det mesta.</desc>
     <programme channel="660bfcd07bcd860008796ae8-SE" start="20261221193600 +0000" stop="20261221211000 +0000">
         <title>FIFA Beach Soccer</title>
         <desc>Fotbollsunderhållning för fans! Titta på dokumentärer, originalserier och utvalda livematcher samt historiska ögonblick från FIFA World Cup:tm:, FIFA Club World Cup:tm:, FIFA Women's World Cup:tm: och mycket mer.</desc>
-        <icon src="https://images.pluto.tv/series/680a7cc300cabfe6fe0e8715/tile_1797873561513.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/680a7cc300cabfe6fe0e8715/tile_1797884279510.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="660bfcd07bcd860008796ae8-SE" start="20261221211000 +0000" stop="20261221223400 +0000">
         <title>Beach Soccer</title>
@@ -3705,7 +3705,7 @@ Helt klart en vildsvinsjakt som bjuder på det mesta.</desc>
     <programme channel="660bfcd07bcd860008796ae8-SE" start="20261221223400 +0000" stop="20261222000800 +0000">
         <title>FIFA Beach Soccer</title>
         <desc>Fotbollsunderhållning för fans! Titta på dokumentärer, originalserier och utvalda livematcher samt historiska ögonblick från FIFA World Cup:tm:, FIFA Club World Cup:tm:, FIFA Women's World Cup:tm: och mycket mer.</desc>
-        <icon src="https://images.pluto.tv/series/680a7cc300cabfe6fe0e8715/tile_1797873561513.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/680a7cc300cabfe6fe0e8715/tile_1797884279510.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="660d7232635c75000828c95a-SE" start="20261221190000 +0000" stop="20261221193000 +0000">
         <title>Realmadrid TV</title>
@@ -12245,6 +12245,11 @@ alltid varit så glamouröst för Roland och Rolandz…</desc>
         <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
         <icon src="https://images.pluto.tv/series/68e4c9a1d70c07ace88ec81b/tile_1786097755991.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="68ac56363efb41cd979a8005-SE" start="20261222060000 +0000" stop="20261222113000 +0000">
+        <title>Snooker 900</title>
+        <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
+        <icon src="https://images.pluto.tv/series/68e4c9a1d70c07ace88ec81b/tile_1786097755991.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="68dfa3e2cc3c6cd904052c41-SE" start="20261221223332 +0000" stop="20261222002614 +0000">
         <title>EHF Men's Champions League: Aalborg Håndbold vs Orlen Wisła Płock (2 december 2026)</title>
         <desc>EHF Men's Champions League: Aalborg Håndbold vs Orlen Wisła Płock (2 december 2026)</desc>
@@ -12588,7 +12593,7 @@ alltid varit så glamouröst för Roland och Rolandz…</desc>
     <programme channel="660bfcd07bcd860008796ae8-SE" start="20261221223400 +0000" stop="20261222000800 +0000">
         <title>FIFA Beach Soccer</title>
         <desc>Fotbollsunderhållning för fans! Titta på dokumentärer, originalserier och utvalda livematcher samt historiska ögonblick från FIFA World Cup:tm:, FIFA Club World Cup:tm:, FIFA Women's World Cup:tm: och mycket mer.</desc>
-        <icon src="https://images.pluto.tv/series/680a7cc300cabfe6fe0e8715/tile_1797873561513.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+        <icon src="https://images.pluto.tv/series/680a7cc300cabfe6fe0e8715/tile_1797884279510.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="660bfcd07bcd860008796ae8-SE" start="20261222000800 +0000" stop="20261222014300 +0000">
         <title>1991 FIFA Women's World Cup</title>
@@ -21037,6 +21042,11 @@ gammal rustning i Tjolöholms slott.</desc>
         <title>Snooker 900</title>
         <desc>Snooker 900 is the new fast, 15-minute version of snooker. It features legends like Jimmy White and showcases top amateurs, juniors, women, and disabled players.</desc>
         <icon src="https://images.pluto.tv/series/68e4c9a1d70c07ace88ec81b/tile_1786097755991.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="68ac56363efb41cd979a8005-SE" start="20261222113000 +0000" stop="20261222150000 +0000">
+        <title>Snooker 900</title>
+        <desc>Live Snooker 900 är den nya snabba och spännande versionen av spelet! Kom och titta på veckovisa tävlingar, arkivmatcher, studiosegment och mycket mer.</desc>
+        <icon src="https://images.pluto.tv/series/69712b01b06fa36c2ba2d160/tile_1785525467779.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="68dfa3e2cc3c6cd904052c41-SE" start="20261222021819 +0000" stop="20261222040413 +0000">
         <title>EHF Men's Champions League: Füchse Berlin vs Paris Saint-Germain (3 december 2026)</title>
@@ -30859,6 +30869,11 @@ denna Hollywooddröm, fast på teater.</desc>
         <desc>Barnaby utreder den åldrade feministen Mildred Danvers och den kvinnofientliga kyrkoherden pastor Gantis mystiska dödsfall.</desc>
         <icon src="https://images.pluto.tv/series/622eff59562702001a844182/tile_1769761936827.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
+    <programme channel="6964b9560e5b3f70cc9263bc-SE" start="20261222110159 +0000" stop="20261222124644 +0000">
+        <title>Morden i Midsomer: Avsnitt 1802</title>
+        <desc>Mystiska ljussken syns på himlen över den kända UFO-skådarplatsen Cooper Hill, och UFO-skådarbesökare är övertygade om att det är utomgjordingar som är ansvariga.</desc>
+        <icon src="https://images.pluto.tv/series/622eff59562702001a844182/tile_1769761936827.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
     <programme channel="6964b9e19bf57be1537fc7d7-SE" start="20261222063056 +0000" stop="20261222072348 +0000">
         <title>Bull</title>
         <desc>Bull takes on a pro bono client who was poorly advised by his public defender to plead guilty to a misdemeanor assault charge and is now facing felony manslaughter after the victim dies.</desc>
@@ -39418,6 +39433,11 @@ denna Hollywooddröm, fast på teater.</desc>
         <title>Star Trek III: The Search for Spock</title>
         <desc>Kirks triumf över Khan och skapandet av Genesisplaneten är tomma segrar. Spock är död och McCoy blir driven till vansinne. Ett besök av Sarek, Spocks far, avslöjar något chockerande: Spocks livsessens finns i McCoy.</desc>
         <icon src="https://images.pluto.tv/series/642e93bbfe0679001a414d49/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
+    </programme>
+    <programme channel="6400c2a6cb41a40008dbe5bc-SE" start="20261222152700 +0000" stop="20261222174600 +0000">
+        <title>Star Trek IV: The Voyage Home</title>
+        <desc>Det är 2200-talet och en utomjordisk makt tömmer haven. För att rädda mänskligheten måste Kirk och hans besättning resa till 1986 där de hittar en värld av punk, pizza och kontantbetalning på bussarna, det mest främmande de någonsin stött på.</desc>
+        <icon src="https://images.pluto.tv/series/64380a3c20cb77001afa2118/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660"/>
     </programme>
     <programme channel="65c340983ba51e00083988e8-SE" start="20261222101500 +0000" stop="20261222110800 +0000">
         <title>Monster Jam Stadium Championship Series</title>
